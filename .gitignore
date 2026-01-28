@@ -1,0 +1,26 @@
+# Dependencies
+/vendor/
+
+# IDE & Editor
+.idea/
+.vscode/
+*.sublime-*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+debug_post.txt
+
+# Environment
+.env
+*.env.local
+
+# Uploaded images (optional - uncomment if you don't want to track uploads)
+# /assets/images/
+# /admin/images/
+
+# Cache
+*.cache
